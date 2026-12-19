@@ -322,7 +322,7 @@ addEventListener('scroll', onScroll, {passive: true});
 /* ---------- v2 effects ---------- */
 const RM = matchMedia('(prefers-reduced-motion:reduce)').matches, FINE = matchMedia('(pointer:fine)').matches;
 // 3D extruded symbol
-{ const sx = $('#sx'), N = 22, poly = document.getElementById('sym').innerHTML;
+if ($('#sx')) { const sx = $('#sx'), N = 22, poly = document.getElementById('sym').innerHTML;
   sx.innerHTML = Array.from({length: N}, (_, i) => { const t = i / (N - 1), front = i === N - 1;
     const fill = front ? 'url(#symg)' : `color-mix(in srgb, var(--acc) ${Math.round(12 + t * 45)}%, #000)`;
     return `<svg viewBox="0 0 552 323" style="transform:translateZ(${(i - N) * 3}px)">${front ? '<defs><linearGradient id="symg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="var(--acc)"/><stop offset="1" stop-color="color-mix(in srgb,var(--acc) 55%,#000)"/></linearGradient></defs>' : ''}<g fill="${fill}">${poly}</g></svg>`; }).join(''); }
@@ -354,14 +354,14 @@ const sizeHS = () => { const hs = $('#hs'), tr = $('#htrack'); if (!hs) return; 
 addEventListener('resize', sizeHS);
 function scrollFx(y) {
   if (!$('#v-home').classList.contains('on') || RM) return;
-  const ga = $('.g-a'), gb = $('.g-b'); if (ga) { ga.style.transform = `translateX(${-y * .5}px)`; gb.style.transform = `translateX(${-900 + y * .5}px)`; }
+  const ga = $('.g-a'), gb = $('.g-b'); if (ga && gb) { ga.style.transform = `translateX(${-y * .5}px)`; gb.style.transform = `translateX(${-900 + y * .5}px)`; }
   const sp = $('#spot'), r = sp.getBoundingClientRect(), pr = Math.min(1, Math.max(0, -r.top / (sp.offsetHeight - innerHeight)));
   $('#sbar').style.width = pr * 100 + '%'; if (r.top < innerHeight && r.bottom > 0) setSpot(Math.min(SPOT.length - 1, Math.floor(pr * SPOT.length)));
   if (innerWidth > 860) { const hs = $('#hs'), hr = hs.getBoundingClientRect(), tr = $('#htrack'), max = tr.scrollWidth - innerWidth;
     const k = Math.min(1, Math.max(0, -hr.top / (hs.offsetHeight - innerHeight))); tr.style.transform = `translateX(${-k * max}px)`; }
   const kn = $('.kin'), kr = kn.getBoundingClientRect(), kp = (innerHeight - kr.top) / (innerHeight + kr.height);
   $('#kt1').style.transform = `translateX(${(kp - .5) * 40}vw)`; $('#kt2').style.transform = `translateX(${(.5 - kp) * 40}vw)`;
-  const s3 = $('.sym3d'); if (s3) s3.style.marginTop = (-y * .25) + 'px';
+  const tp = $('#tpanels'); if (tp && y < innerHeight) tp.style.transform = `translateY(${y * .08}px)`;
 }
 // menu
 const MENU = [['Shop all','shop','#ffffff','iso_choc','All 18 flavors'],['Build ISO','p-iso-choc','#1FC8E3','iso_choc','Whey Protein Isolate'],['Build Whey','build-flavors','#FF8A1F','whey_caramel','Whey Protein Blend'],['Build Night','build-flavors','#8E63F0','night_choc','Micellar Casein'],['Gain','gain','#E8283F','gain_vanilla','Serious Mass Gainer'],['Lean','lean','#EC4A93','lean_straw','Meal Replacement'],['Go Packs','go-packs','#ffffff','lean_caramel','24 single-serve packets']];
@@ -387,6 +387,13 @@ if (!RM) setInterval(() => $$('.view.on .ctrack').forEach(t => { if (t.matches('
 function banFx() { $$('.view.on .cban figure img, .view.on .cult img').forEach(im => { const r = im.parentElement.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
   const k = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));  }); }
 addEventListener('scroll', banFx, {passive: true});
+
+// hero triptych: hover expands a panel, auto-rotates otherwise
+{ const ps = $$('#tpanels .tp'); let ti = 1, hov = false;
+  const setT = i => { ti = i; ps.forEach((p, j) => p.classList.toggle('on', j === i)); }; setT(1);
+  ps.forEach((p, i) => { p.addEventListener('mouseenter', () => { hov = true; setT(i); }); p.addEventListener('focus', () => setT(i)); });
+  $('#tpanels').addEventListener('mouseleave', () => { hov = false; });
+  if (!RM) setInterval(() => { if (!hov && $('#v-home').classList.contains('on') && scrollY < innerHeight) setT((ti + 1) % ps.length); }, 3800); }
 
 /* ---------- router ---------- */
 const lineAcc = {build:'#1FC8E3', gain:'#E8283F', lean:'#EC4A93', 'go-packs':'#ffffff'};
