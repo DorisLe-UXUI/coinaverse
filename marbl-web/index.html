@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MARBL Performance Nutrition</title>
+<meta name="claude:search" content="A black, grain-textured e-commerce website prototype with a 3D logo hero, a pinned product spotlight, a sideways-scrolling flavor gallery and a full-screen menu, for MARBL, a US sports nutrition brand with three lines: BUILD protein, GAIN mass gainer and LEAN meal shake. Visitors browse 18 flavors, read nutrition facts, take a formula finder quiz and add tubs or 24-packet Go Packs to a cart. It resembles a premium supplement brand storefront with product pages, line pages, FAQ and contact.">
+<meta name="description" content="MARBL Performance Nutrition: BUILD whey isolate, whey blend and casein protein, GAIN mass gainer and LEAN meal replacement shakes. 18 flavors, clean labels, no amino spiking.">
+<meta name="theme-color" content="#060608">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MARBL Performance Nutrition — Sculpted, not born.">
+<meta property="og:description" content="Protein, mass gainer and meal shakes built for the work nobody sees. 18 flavors across BUILD, GAIN and LEAN.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "MARBL Nutrition", "url": "https://marbl.com", "slogan": "Sculpted, not born.", "email": "hello@marbl.com"}, {"@type": "WebSite", "name": "MARBL Performance Nutrition", "url": "https://marbl.com"}]}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><symbol id="sym" viewBox="0 0 552 323"><polygon points="39,0 156,0 217,115 107,323 0,323 104,125"/><polygon points="309,0 415,0 244,323 138,323"/><polygon points="447,0 541,0 461,150 552,323 446,323 361,163"/></symbol></svg>
+<div id="prog"></div>
+<div id="wipe" aria-hidden="true"></div>
+<div id="cur" aria-hidden="true"></div>
+<header id="hdr">
+  <div class="ann" id="ann"><div><span>Free US shipping over $75</span><span>Mix any flavors</span><span>18 flavors · 5 formulas</span><span>No amino spiking</span><span>Free US shipping over $75</span><span>Mix any flavors</span><span>18 flavors · 5 formulas</span><span>No amino spiking</span></div></div>
+  <div class="hd">
+    <a class="logo" href="#home" aria-label="MARBL home"><svg><use href="#sym"/></svg><img src="img/wordmark.svg" alt="MARBL" width="114" height="20"></a>
+    <nav class="main" aria-label="Main"><a href="#build">Build</a><a href="#gain">Gain</a><a href="#lean">Lean</a><a href="#go-packs">Go Packs</a><a href="#science">Science</a></nav>
+    <div class="hico">
+      <a class="ib" href="#shop" aria-label="Search products"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a>
+      <button class="ib" id="cartBtn" aria-label="Open cart"><svg viewBox="0 0 24 24"><path d="M5 7h14l-1.5 12h-11z"/><path d="M9 7a3 3 0 016 0"/></svg><span id="cc"></span></button>
+      <a class="btn sm shopnow" href="#shop">Shop now<i>→</i></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<div id="menu" aria-hidden="true">
+  <div class="mglow" id="mglow"></div>
+  <div class="mwrap">
+    <ul class="mlist" id="mlist"></ul>
+    <div class="mprod"><img id="mimg" src="img/p/iso_choc.webp" alt=""><span id="mcap">BUILD ISO · Whey Protein Isolate</span></div>
+    <ul class="mside"><li><a href="#science">Science</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="#shop">Shop all</a></li></ul>
+  </div>
+</div>
+
+<main id="app">
+
+<!-- ================= HOME ================= -->
+<section class="view" id="v-home" data-title="MARBL Performance Nutrition — Protein, Mass Gainer & Meal Shakes" data-desc="Shop MARBL BUILD protein, GAIN mass gainer and LEAN meal replacement shakes. 18 flavors, transparent labels, no amino spiking. Sculpted, not born.">
+  <div class="hero2" id="hero2">
+    <div class="ghost g-a" aria-hidden="true"><span>Cold-filtered isolate · Licensed for the grind · </span><span>Cold-filtered isolate · Licensed for the grind · </span></div>
+    <div class="ghost g-b" aria-hidden="true"><span>No amino spiking · Real protein · </span><span>No amino spiking · Real protein · </span></div>
+    <div class="halo"></div>
+    <div class="sym3d" id="sym3d" aria-hidden="true"><div class="sx" id="sx"></div></div>
+    <div class="h2txt wrap">
+      <h1><span class="l1">Sculpted,</span><span class="l2">not born.</span></h1>
+      <div class="hside"><p class="lead">Protein, mass gainer and meal shakes for the work nobody sees. Three formulas, three goals, 18 flavors you will actually finish.</p>
+      <div class="cta"><a class="btn" href="#shop">Shop now<i>→</i></a><a class="btn gh" href="#finder">Find your formula</a></div></div>
+    </div>
+    <div class="scrollhint">Scroll<i></i></div>
+  </div>
+
+  <section class="spot" id="spot" aria-label="Formula spotlight">
+    <div class="spin">
+      <div class="sghost" id="sghost" aria-hidden="true"></div>
+      <div class="sfloor"></div>
+      <ol class="sidx" id="sidx"></ol>
+      <div class="sstage"><img class="stub" id="stub" src="img/p/iso_choc.webp" alt=""></div>
+      <div class="sinfo" id="sinfo"></div>
+      <div class="sbar"><i id="sbar"></i></div>
+    </div>
+  </section>
+
+  <div id="homeBan"></div>
+
+  <div class="mq" aria-hidden="true"><div><span>Cold-filtered isolate</span><span>No amino spiking</span><span>18 flavors</span><span>Build · Gain · Lean</span><span>Earned, not given</span><span>Cold-filtered isolate</span><span>No amino spiking</span><span>18 flavors</span><span>Build · Gain · Lean</span><span>Earned, not given</span></div></div>
+
+  <section class="band"><div class="wrap">
+    <div class="sechd"><div><div class="kick">Choose your goal</div><h2 class="rv">One brand.<br>Three missions.</h2></div><p class="mut rv d1">Every line has its own color, so you can find yours on the shelf, in the gym bag and in the dark.</p></div>
+    <div class="goals" id="goals"></div>
+  </div></section>
+
+  <section class="strip band" aria-label="Sculpted, not born">
+    <div class="wrap"><div class="kick">The mindset</div></div>
+    <div class="sgrid wrap">
+      <figure><img src="img/s/02_BUILD-ISO_vanilla_gym.webp" alt="Athlete resting on a gym bench" loading="lazy"><figcaption>Sculpted,</figcaption></figure>
+      <figure><img src="img/s/07_GAIN_vanilla_go-bigger.webp" alt="GAIN tub on a stage" loading="lazy"><figcaption>not</figcaption></figure>
+      <figure><img src="img/s/10_LEAN_straw_kitchen.webp" alt="LEAN shake in a kitchen" loading="lazy"><figcaption>born.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="hscroll" id="hs" aria-label="All flavors">
+    <div class="hin">
+      <div class="hhead wrap"><div><div class="kick">18 flavors</div><h2>Pick your poison.<br><span class="o">Every one is clean.</span></h2></div><a class="btn gh" href="#shop">Shop all<i>→</i></a></div>
+      <div class="htrack" id="htrack"></div>
+    </div>
+  </section>
+
+  <section class="cult" id="homeCult"></section>
+
+  <section class="kin" aria-hidden="true"><div class="kt" id="kt1">Earned</div><div class="kt o" id="kt2">not given</div></section>
+
+  <section class="band" style="background:var(--bg2)"><div class="wrap split">
+    <div class="sp-img rv"><img src="img/s/01_BUILD-ISO_vanilla_science.webp" alt="BUILD ISO Vanilla Bean: 25 g protein, 5.5 g BCAAs, 110 calories" loading="lazy" width="960" height="1200"></div>
+    <div>
+      <div class="kick">Label first</div>
+      <h2 class="rv">What's on the label is what's in the tub.</h2>
+      <p class="lead rv d1">No proprietary blends, no free amino acids padding the protein number, no hidden sugars. Read every gram before you buy.</p>
+      <ul class="ticks rv d2"><li>Protein counted only from the protein sources listed in the ingredients</li><li>Full Nutrition or Supplement Facts on every product page</li><li>Stevia-sweetened BUILD formulas with 0 g added sugar on ISO</li><li>Allergens called out in bold, on the tub and online</li></ul>
+      <a class="btn" href="#science">See the science<i>→</i></a>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap">
+    <div class="stats" id="stats">
+      <div><b data-n="18">0</b><span>flavors across 5 formulas</span></div>
+      <div><b data-n="25" data-u="g">0</b><span>protein per BUILD ISO scoop</span></div>
+      <div><b data-n="650">0</b><span>calories per GAIN serving</span></div>
+      <div><b data-n="6" data-u="g">0</b><span>fiber in every LEAN shake</span></div>
+    </div>
+  </div></section>
+
+  <section class="band" id="finder" style="padding-top:0"><div class="wrap">
+    <div class="quiz" id="quiz"></div>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <div class="sechd"><div><div class="kick">How it works</div><h2 class="rv">Scoop. Shake. Done.</h2></div></div>
+    <div class="steps">
+      <div class="step rv"><b>1</b><h3>Scoop</h3><p class="mut">One level scoop of BUILD or LEAN, two of GAIN. Every tub has the scoop inside.</p></div>
+      <div class="step rv d1"><b>2</b><h3>Shake</h3><p class="mut">8–12 oz of cold water or milk for BUILD and LEAN, 16–20 oz for GAIN. Shake 15–20 seconds.</p></div>
+      <div class="step rv d2"><b>3</b><h3>Repeat</h3><p class="mut">Results come from consistency. Make it part of the same routine every day.</p></div>
+    </div>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <div class="sechd"><div><div class="kick">In the wild</div><h2 class="rv">Built for real routines</h2></div><div class="railnav"><button data-rail="sc" data-dir="-1" aria-label="Previous">←</button><button data-rail="sc" data-dir="1" aria-label="Next">→</button></div></div>
+    <div class="scenes" id="sc"></div>
+  </div></section>
+
+  <section class="band studio"><div class="wrap split rv2">
+    <div class="sp-img packsp"><img src="img/v/iso_choc_pack.webp" alt="MARBL Go Pack box of 24 single-serve BUILD ISO packets with two packets" loading="lazy"></div>
+    <div>
+      <div class="kick">Go Packs</div>
+      <h2>24 packets.<br>Zero excuses.</h2>
+      <p class="lead mut" style="color:#40404a">Every formula in single-serve packets. Tear, pour, shake: in the car, the office, the airport.</p>
+      <a class="btn" href="#go-packs">Shop Go Packs</a>
+    </div>
+  </div></section>
+
+  <section class="band"><div class="wrap split">
+    <div>
+      <div class="kick">The MARBL list</div>
+      <h2 class="rv">Get 15% off your first order</h2>
+      <p class="mut rv d1">New flavors, training guides and restocks. No spam, unsubscribe anytime.</p>
+      <form class="nl rv d2" id="nl1"><input id="nlEmail1" type="email" required placeholder="Email address" aria-label="Email address"><button class="btn" type="submit">Join</button></form>
+      <div class="ok" id="nlok1"></div>
+    </div>
+    <div class="sp-img rv d1"><img src="img/s/13_LEAN_caramel_fuel-everyday.webp" alt="LEAN Salted Caramel meal shake on a kitchen counter" loading="lazy" width="960" height="1200" style="aspect-ratio:16/11;object-fit:cover"></div>
+  </div></section>
+</section>
+
+<!-- ================= SHOP ================= -->
+<section class="view" id="v-shop" data-title="Shop All — MARBL Protein, Mass Gainer & Meal Shakes" data-desc="Shop every MARBL formula: BUILD ISO, BUILD WHEY, BUILD NIGHT casein, GAIN mass gainer and LEAN meal replacement. Tubs and 24-packet Go Packs.">
+  <div class="lhero" style="padding-bottom:30px;--acc:#ffffff"><div class="wrap" style="grid-template-columns:minmax(0,1fr)">
+    <div><div class="kick">Shop</div><h1>All formulas</h1><p class="lead">18 flavors across 5 formulas. Tubs and 24-packet Go Packs.</p></div>
+  </div></div>
+  <section class="cult" style="padding-top:0"><img src="img/c/podium_18.webp" alt="All 18 MARBL flavors on a podium: GAIN, BUILD ISO, WHEY, NIGHT and LEAN" width="1376" height="768"></section>
+  <div class="wrap" style="padding-bottom:100px">
+    <div class="toolbar"><div class="filt" id="filt"></div>
+      <label class="small">Sort <select id="sort"><option value="f">Featured</option><option value="lh">Price: low to high</option><option value="hl">Price: high to low</option><option value="p">Protein per serving</option></select></label></div>
+    <div class="grid" id="shopGrid"></div>
+    <p class="small" style="margin-top:30px">Prices shown are sample prices for this preview.</p>
+  </div>
+</section>
+
+<!-- ================= LINE PAGES (rendered) ================= -->
+<section class="view" id="v-build" data-title="BUILD Protein — Whey Isolate, Whey Blend & Casein | MARBL" data-desc="MARBL BUILD protein: ISO cold-filtered whey isolate, WHEY everyday blend and NIGHT micellar casein. 24–25 g protein per scoop, no amino spiking."></section>
+<section class="view" id="v-gain" data-title="GAIN Serious Mass Gainer — 650 Calories, 40 g Protein | MARBL" data-desc="MARBL GAIN mass gainer: 650 calories, 40 g protein and oat-based carbs per serving for hard gainers. Double Chocolate, Vanilla Milkshake, Cookies & Cream."></section>
+<section class="view" id="v-lean" data-title="LEAN Meal Replacement Shake — 20 g Protein, 6 g Fiber | MARBL" data-desc="MARBL LEAN meal replacement shake: 200 calories, 20 g protein and 6 g fiber. Salted Caramel, Vanilla Chai, Strawberry Cream, Café Mocha."></section>
+<section class="view" id="v-go-packs" data-title="Go Packs — 24 Single-Serve Protein Packets | MARBL" data-desc="MARBL Go Packs: boxes of 24 single-serve packets of BUILD, GAIN and LEAN. Tear, pour and shake anywhere."></section>
+<section class="view" id="v-pdp" data-title="" data-desc=""></section>
+
+<!-- ================= SCIENCE ================= -->
+<section class="view" id="v-science" data-title="The Science — Clean Labels, No Amino Spiking | MARBL" data-desc="How MARBL formulates: protein sources compared, digestion speed of whey vs casein, why we never amino spike, and how to read a supplement label.">
+  <div class="lhero"><div class="wrap">
+    <div><div class="kick">Science</div><h1>Fewer claims.<br>More grams.</h1><p class="lead" style="margin-top:22px">We formulate around the nutrients that do the work and print every one of them. Here is how to read a MARBL label and why each formula is built the way it is.</p><a class="btn" href="#shop" style="margin-top:20px">Shop formulas</a></div>
+    <div class="sp-img"><img src="img/s/03_BUILD-ISO_choc_engineered.webp" alt="BUILD ISO Chocolate Fudge engineered for the grind" width="960" height="1200" style="aspect-ratio:4/4.4;object-fit:cover"></div>
+  </div></div>
+  <section class="band"><div class="wrap">
+    <div class="kick">Protein sources</div><h2 class="rv" style="margin-bottom:40px">Fast, steady or slow</h2>
+    <div class="cmp">
+      <div class="row rv"><h4>Typical digestion speed (relative)</h4>
+        <div class="bar" style="--c:#1FC8E3"><span>Whey isolate</span><i><em data-w="95"></em></i><b>Fast</b></div>
+        <div class="bar" style="--c:#FF8A1F"><span>Whey blend</span><i><em data-w="80"></em></i><b>Fast</b></div>
+        <div class="bar" style="--c:#EC4A93"><span>Milk + pea</span><i><em data-w="55"></em></i><b>Steady</b></div>
+        <div class="bar" style="--c:#8E63F0"><span>Casein</span><i><em data-w="25"></em></i><b>Slow</b></div>
+      </div>
+      <div class="row rv"><h4>Protein per serving</h4>
+        <div class="bar" style="--c:#E8283F"><span>GAIN</span><i><em data-w="100"></em></i><b>40 g</b></div>
+        <div class="bar" style="--c:#1FC8E3"><span>BUILD ISO</span><i><em data-w="62.5"></em></i><b>25 g</b></div>
+        <div class="bar" style="--c:#FF8A1F"><span>BUILD WHEY</span><i><em data-w="60"></em></i><b>24 g</b></div>
+        <div class="bar" style="--c:#8E63F0"><span>BUILD NIGHT</span><i><em data-w="60"></em></i><b>24 g</b></div>
+        <div class="bar" style="--c:#EC4A93"><span>LEAN</span><i><em data-w="50"></em></i><b>20 g</b></div>
+      </div>
+    </div>
+    <p class="small" style="margin-top:24px">Digestion speeds are general, relative comparisons of protein types, not measurements of MARBL products.</p>
+  </div></section>
+  <section class="band" style="background:var(--bg2)"><div class="wrap">
+    <div class="kick">Our standards</div><h2 class="rv" style="margin-bottom:40px">Four rules for every tub</h2>
+    <div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+      <div class="step rv"><b>A</b><h3>No amino spiking</h3><p class="mut">No added glycine, taurine or free aminos to inflate the protein number. Protein grams come from protein.</p></div>
+      <div class="step rv d1"><b>B</b><h3>No prop blends</h3><p class="mut">Every ingredient listed in order of weight. Nothing hidden behind a "matrix".</p></div>
+      <div class="step rv d2"><b>C</b><h3>Taste-tested</h3><p class="mut">Flavors are made to be finished: real cocoa, real coffee, real cookie pieces where it says so.</p></div>
+      <div class="step rv d3"><b>D</b><h3>Allergens upfront</h3><p class="mut">Milk, wheat and soy shown in bold on the label and on every product page.</p></div>
+    </div>
+  </div></section>
+  <section class="band"><div class="wrap split">
+    <div><div class="kick">Read the label</div><h2 class="rv">Three numbers that matter</h2>
+      <ul class="ticks"><li><span><b>Protein per scoop vs scoop weight.</b> 25 g in a 31 g scoop (BUILD ISO) means about 80% protein by weight.</span></li><li><span><b>Calories from what you need.</b> GAIN puts 650 calories in carbs and protein, not fillers you cannot pronounce.</span></li><li><span><b>Added sugars.</b> Listed on every Nutrition Facts panel, so you can compare formulas honestly.</span></li></ul>
+    </div>
+    <div class="sp-img rv d1"><img src="img/s/06_BUILD-ISO_choc_built-different.webp" alt="BUILD ISO tub on a pedestal in an industrial gym" loading="lazy" width="960" height="1200"></div>
+  </div></section>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="view" id="v-about" data-title="About MARBL — Sculpted, Not Born" data-desc="MARBL is a US performance nutrition brand built on one belief: strength is sculpted by consistent work. Learn about our formulas and standards.">
+  <div class="lhero" style="--acc:#1FC8E3"><div class="wrap">
+    <div><div class="kick">About</div><h1>Sculpted,<br>not born.</h1><p class="lead" style="margin-top:22px">Marble does not become a statue by luck. It takes thousands of small, deliberate cuts. Bodies work the same way: early alarms, last reps, meals you prepped on Sunday.</p></div>
+    <div class="sp-img"><img src="img/c/culture.webp" alt="MARBL performance culture: built by the work" width="1376" height="768" style="aspect-ratio:4/4.4;object-fit:cover"></div>
+  </div></div>
+  <section class="band"><div class="wrap split">
+    <div><div class="kick">Why MARBL</div><h2 class="rv">Fuel for the work nobody sees</h2></div>
+    <div class="rv d1"><p class="lead">We started MARBL because shopping for protein felt like decoding marketing. Labels padded with free amino acids, flavors nobody finished, tubs that all looked the same.</p><p class="mut">So we built three lines with one rule: make the label easy to read and the shake easy to drink. BUILD for muscle, GAIN for size, LEAN for everyday nutrition, each with its own color so you never grab the wrong tub.</p></div>
+  </div></section>
+  <section class="band" style="background:var(--bg2)"><div class="wrap">
+    <div class="kick">What we stand for</div>
+    <div class="steps" style="margin-top:30px">
+      <div class="step rv"><b>01</b><h3>Earned, not given</h3><p class="mut">No shortcuts, no miracle claims. Supplements support the work; they do not replace it.</p></div>
+      <div class="step rv d1"><b>02</b><h3>Honest labels</h3><p class="mut">If it is in the tub, it is on the label, in the order of how much is in there.</p></div>
+      <div class="step rv d2"><b>03</b><h3>Made to finish</h3><p class="mut">A shake you dread is a shake you skip. Flavor is part of the formula.</p></div>
+    </div>
+  </div></section>
+  <section class="band"><div class="wrap" style="text-align:center"><h2 class="rv">Start your next rep</h2><p class="lead rv d1" style="margin:18px auto 28px">Find the formula that matches your goal.</p><a class="btn" href="#home" data-go="finder">Take the formula finder</a></div></section>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="view" id="v-faq" data-title="FAQ — MARBL Protein, Gainer & Meal Shake Questions" data-desc="Answers about MARBL BUILD, GAIN and LEAN: which formula to choose, how to use each, allergens, Go Packs, shipping and returns.">
+  <div class="lhero" style="padding-bottom:40px"><div class="wrap" style="grid-template-columns:minmax(0,1fr)"><div><div class="kick">Help</div><h1>Questions,<br>answered.</h1></div></div></div>
+  <div class="wrap faq" style="padding-bottom:100px;max-width:900px" id="faqList"></div>
+  <p class="small wrap" style="max-width:900px;padding-bottom:80px">Shipping and return terms shown here are placeholders until the store policy is final.</p>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="view" id="v-contact" data-title="Contact MARBL — Customer Support" data-desc="Contact MARBL customer support about orders, products, wholesale and partnerships.">
+  <div class="lhero"><div class="wrap">
+    <div><div class="kick">Contact</div><h1>Talk to us.</h1><p class="lead" style="margin:22px 0">Orders, flavors, wholesale or athlete partnerships. We reply within one business day.</p>
+      <p><b>Email</b><br><span class="mut">hello@marbl.com</span></p><p><b>Hours</b><br><span class="mut">Monday–Friday, 9 a.m.–5 p.m. ET</span></p></div>
+    <form class="form" id="cform">
+      <label>Name<input id="cName" required autocomplete="name"></label>
+      <label>Email<input id="cEmail" type="email" required autocomplete="email"></label>
+      <label>Topic<select id="cTopic"><option>Order support</option><option>Product question</option><option>Wholesale</option><option>Partnerships</option></select></label>
+      <label>Message<textarea id="cMsg" rows="5" required></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <div class="ok" id="cok"></div>
+    </form>
+  </div></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div><a class="logo" href="#home" aria-label="MARBL home"><svg style="width:52px;height:30px;fill:var(--acc)"><use href="#sym"/></svg><img src="img/wordmark.svg" alt="MARBL" width="130" height="23" style="height:23px"></a>
+        <p class="mut" style="margin-top:18px">Performance nutrition for the work nobody sees.</p>
+        <form class="nl" id="nl2"><input id="nlEmail2" type="email" required placeholder="Email for 15% off" aria-label="Email address"><button class="btn sm" type="submit">Join</button></form><div class="ok" id="nlok2"></div></div>
+      <div><h4>Shop</h4><ul><li><a href="#build">BUILD protein</a></li><li><a href="#gain">GAIN mass gainer</a></li><li><a href="#lean">LEAN meal shake</a></li><li><a href="#go-packs">Go Packs</a></li><li><a href="#shop">All products</a></li></ul></div>
+      <div><h4>Learn</h4><ul><li><a href="#science">Science</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Support</h4><ul><li><a href="#contact">Contact</a></li><li><a href="#faq">Shipping &amp; returns</a></li><li><a href="#contact">Wholesale</a></li></ul></div>
+    </div>
+    <p class="disc">*These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. LEAN: enjoy as part of a balanced, reduced-calorie diet and regular exercise. Nutrition values shown are preview values; refer to the label on your product.</p>
+    <div class="fb"><span>© <span id="yr"></span> MARBL Nutrition LLC. All rights reserved.</span><span>Privacy · Terms · Accessibility</span></div>
+    <div class="bigword" aria-hidden="true">Sculpted</div>
+  </div>
+</footer>
+
+<div id="shade"></div>
+<aside id="cart" aria-label="Cart">
+  <div class="ch"><h3>Your cart</h3><button class="ib" id="cartX" aria-label="Close cart"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div id="ci"></div>
+  <div class="cf"><div class="ship" id="ship"></div><div class="tot"><span>Subtotal</span><span id="sub">$0.00</span></div><button class="btn" style="width:100%" id="checkout">Checkout</button><p class="small" style="margin:10px 0 0;text-align:center" id="coMsg">Checkout connects when the store goes live.</p></div>
+</aside>
+<div id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/content.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
